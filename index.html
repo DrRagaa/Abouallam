@@ -385,6 +385,49 @@
   </footer>
 
   <!-- ============================================== -->
+  <!-- NEW BOOK ANNOUNCEMENT POPUP (SPSS 4th edition) -->
+  <!-- ============================================== -->
+  <style>
+    #newBookModal .modal-content { border: 2px solid var(--academic-gold); border-radius: 16px; overflow: hidden; }
+    #newBookModal .nb-header { background-color: var(--academic-navy); color: #fff; }
+    #newBookModal .nb-cover { max-height: 300px; width: auto; max-width: 100%; border-radius: 8px; box-shadow: 0 10px 24px rgba(0,0,0,.35); }
+    #newBookModal .nb-soon { background: rgba(197,160,89,.15); border: 1px dashed var(--academic-gold); border-radius: 10px; }
+  </style>
+  <div class="modal fade" id="newBookModal" tabindex="-1" aria-labelledby="newBookTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content" dir="rtl" lang="ar" style="font-family: 'Cairo', sans-serif; text-align: right;">
+        <div class="modal-header nb-header py-2">
+          <span class="badge text-bg-warning text-dark fw-bold"><i class="bi bi-stars me-1"></i> إصدار جديد</span>
+          <button type="button" class="btn-close btn-close-white ms-0 me-auto" data-bs-dismiss="modal" aria-label="إغلاق"></button>
+        </div>
+        <div class="modal-body p-4">
+          <div class="row g-4 align-items-center">
+            <div class="col-md-5 text-center">
+              <img src="assets/spss-4th-edition-cover.jpg" alt="غلاف كتاب التحليل الإحصائي للبيانات باستخدام برنامج SPSS – الطبعة الرابعة" class="nb-cover">
+            </div>
+            <div class="col-md-7">
+              <h4 class="fw-bold mb-1" id="newBookTitle" style="color: var(--academic-navy);">التحليل الإحصائي للبيانات باستخدام برنامج SPSS</h4>
+              <div class="fw-semibold mb-3" style="color: var(--academic-gold);">الطبعة الرابعة • محدّثة وفقاً للإصدار IBM SPSS Statistics 32</div>
+              <p class="text-secondary small mb-3" style="line-height: 1.9;">
+                كتاب يأخذ بيد الباحث في تحليل بيانات بحثه خطوة بخطوة، بدءا من إدخال البيانات في البرنامج ومرورا بمعالجتها وتحليلها، وانتهاء بتفسير النتائج وكتابتها. ألفه الأستاذ الدكتور رجاء محمود أبو علام – رحمه الله – لطلبة الدراسات العليا والباحثين في العلوم النفسية والتربوية والسلوكية. ويتناول في اثنين وعشرين فصلا وصف البيانات، واختبار الفروض، ودراسة العلاقات بين المتغيرات، وبناء المقاييس. وقد حدّث تلاميذ المؤلف وأسرته هذه الطبعة وفقا للإصدار 32 من البرنامج، مع الحفاظ على كلمات المؤلف وأسلوبه كما هي.
+              </p>
+              <div class="nb-soon p-3 mb-3 small">
+                <i class="bi bi-hourglass-split me-1" style="color: var(--academic-gold);"></i>
+                <strong>قريباً:</strong> سيُتاح الكتاب للتحميل مجاناً على الموقع خلال الأيام القادمة بإذن الله.
+              </div>
+              <div class="d-flex flex-wrap gap-2">
+                <a href="books.html" class="btn btn-primary btn-sm fw-semibold"><i class="bi bi-book me-1"></i> تفاصيل الكتاب</a>
+                <button type="button" class="btn btn-outline-secondary btn-sm" disabled><i class="bi bi-download me-1"></i> التحميل قريباً</button>
+                <button type="button" class="btn btn-link btn-sm text-muted ms-auto" data-bs-dismiss="modal">إغلاق</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================== -->
   <!-- JAVASCRIPT: BOOTSTRAP + MULTILINGUAL LOGIC    -->
   <!-- ============================================== -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
@@ -607,6 +650,19 @@
       document.querySelectorAll(".lang-btn").forEach(btn => btn.classList.remove("active"));
       event.target.classList.add("active");
     }
+
+    // New book announcement popup: shows once per browser session on the home page
+    window.addEventListener('load', function () {
+      var seen = false;
+      try { seen = sessionStorage.getItem('newBookPopupSeen') === '1'; } catch (e) {}
+      if (seen) return;
+      setTimeout(function () {
+        var el = document.getElementById('newBookModal');
+        if (!el || !window.bootstrap) return;
+        new bootstrap.Modal(el).show();
+        try { sessionStorage.setItem('newBookPopupSeen', '1'); } catch (e) {}
+      }, 800);
+    });
   </script>
 </body>
 </html>
