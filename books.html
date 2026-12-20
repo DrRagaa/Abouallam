@@ -208,7 +208,7 @@
             <div class="d-flex align-items-center gap-3">
               <i class="bi bi-journal-check gold-accent display-6"></i>
               <div>
-                <div class="fs-4 fw-bold text-white">15 مؤلفاً</div>
+                <div class="fs-4 fw-bold text-white">16 مؤلفاً</div>
                 <small class="text-white-50" id="txtBooksCountSubtitle">مرجعاً أكاديمياً منشوراً</small>
               </div>
             </div>
@@ -237,7 +237,7 @@
         <!-- Category Filter Buttons -->
         <div class="col-lg-8 col-md-7 text-md-end">
           <div class="d-flex flex-wrap gap-2 justify-content-md-end">
-            <button class="btn btn-outline-secondary filter-btn active" data-category="all" onclick="setCategory('all', this)" id="catBtnAll">الكل (15)</button>
+            <button class="btn btn-outline-secondary filter-btn active" data-category="all" onclick="setCategory('all', this)" id="catBtnAll">الكل (16)</button>
             <button class="btn btn-outline-secondary filter-btn" data-category="methods" onclick="setCategory('methods', this)" id="catBtnMethods">مناهج البحث العلمي</button>
             <button class="btn btn-outline-secondary filter-btn" data-category="stats" onclick="setCategory('stats', this)" id="catBtnStats">التحليل الإحصائي والتقويم</button>
             <button class="btn btn-outline-secondary filter-btn" data-category="psychology" onclick="setCategory('psychology', this)" id="catBtnPsych">سيكولوجية التعلم والذاكرة</button>
@@ -253,6 +253,45 @@
   <main class="py-5">
     <div class="container">
       <div class="row g-4" id="booksContainer">
+
+        <!-- 16. التحليل الإحصائي للبيانات باستخدام برنامج SPSS – الطبعة الرابعة (2026) -->
+        <div class="col-md-6 col-lg-4 book-item" data-category="stats" data-keywords="التحليل الإحصائي للبيانات باستخدام برنامج SPSS الطبعة الرابعة الإصدار 32 IBM SPSS Statistics 32 تحميل مجاني PDF وصف البيانات اختبار الفروض العلاقات بين المتغيرات بناء المقاييس fourth edition download">
+          <div class="card h-100 book-card shadow-sm">
+            <div class="cover-wrapper">
+              <img src="assets/spss-4th-edition-cover.jpg" 
+                   onerror="this.onerror=null; this.src='https://placehold.co/180x230/1b263b/c5a059?text=SPSS';" 
+                   alt="التحليل الإحصائي للبيانات باستخدام برنامج SPSS – الطبعة الرابعة" 
+                   class="book-cover-img">
+            </div>
+            <div class="card-body p-4 d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="badge text-bg-primary">التحليل الإحصائي والتقويم</span>
+                <span class="badge text-bg-success small">الطبعة الرابعة • متاح للتحميل</span>
+              </div>
+              <h5 class="card-title fw-bold mb-2">التحليل الإحصائي للبيانات باستخدام برنامج SPSS – الطبعة الرابعة</h5>
+              <div class="text-muted small mb-3">
+                <i class="bi bi-cpu me-1"></i> محدّثة وفقاً للإصدار IBM SPSS Statistics 32
+              </div>
+              <p class="card-text text-secondary small flex-grow-1" style="line-height: 1.7;">
+                دليل عملي شامل لتحليل بيانات البحوث النفسية والتربوية باستخدام برنامج SPSS، محدّث وفقا للإصدار 32.
+              </p>
+              <div class="d-flex flex-wrap gap-2 pt-3 border-top mt-auto">
+                <button class="btn btn-outline-primary btn-sm flex-fill" data-bs-toggle="modal" data-bs-target="#modalBook16">
+                  <i class="bi bi-info-circle me-1"></i> <span class="btn-details-label">الفصول والتفاصيل</span>
+                </button>
+                <button class="btn btn-outline-secondary btn-sm" onclick="copyCitation('أبو علام، رجاء محمود. (2026). التحليل الإحصائي للبيانات باستخدام برنامج SPSS (ط. 4).')" title="نسخ توثيق APA">
+                  <i class="bi bi-quote"></i> APA
+                </button>
+                <a href="downloads/spss-4th-edition.pdf" target="_blank" download="التحليل_الإحصائي_SPSS_ط4_ابوعلام.pdf" class="btn btn-danger btn-sm fw-semibold flex-fill">
+                  <i class="bi bi-file-earmark-pdf me-1"></i> تحميل الكتاب PDF
+                </a>
+                <a href="downloads/spss-4th-edition-files.zip" download="ملفات_بيانات_كتاب_SPSS_ط4.zip" class="btn btn-outline-danger btn-sm fw-semibold flex-fill">
+                  <i class="bi bi-file-earmark-zip me-1"></i> ملفات البيانات
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
 
         <!-- 1. مناهج البحث في العلوم النفسية والتربوية -->
         <div class="col-md-6 col-lg-4 book-item" data-category="methods" data-keywords="مناهج البحث في العلوم النفسية والتربوية دار النشر للجامعات 2007 2011 2014 تصميم تجريبي عينات فروض">
@@ -1067,6 +1106,35 @@
     </div>
   </div>
 
+  <!-- Modal 16 -->
+  <div class="modal fade" id="modalBook16" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header text-white" style="background-color: var(--academic-navy);">
+          <h5 class="modal-title fw-bold">التحليل الإحصائي للبيانات باستخدام برنامج SPSS – الطبعة الرابعة</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body p-4 small" style="line-height: 1.8;">
+          <div class="alert alert-light border mb-3"><strong>الطبعة:</strong> الرابعة، محدّثة وفقاً للإصدار IBM SPSS Statistics 32 &bull; <strong>المجال:</strong> الإحصاء الوصفي والاستدلالي وتحليل بيانات البحوث</div>
+          <h6 class="fw-bold text-primary mb-2">نبذة تفصيلية:</h6>
+          <p class="text-muted">كتاب يأخذ بيد الباحث في تحليل بيانات بحثه خطوة بخطوة، بدءا من إدخال البيانات في البرنامج ومرورا بمعالجتها وتحليلها، وانتهاء بتفسير النتائج وكتابتها. ألفه الأستاذ الدكتور رجاء محمود أبو علام – رحمه الله – لطلبة الدراسات العليا والباحثين في العلوم النفسية والتربوية والسلوكية. ويتناول في اثنين وعشرين فصلا وصف البيانات، واختبار الفروض، ودراسة العلاقات بين المتغيرات، وبناء المقاييس. وقد حدّث تلاميذ المؤلف وأسرته هذه الطبعة وفقا للإصدار 32 من البرنامج، مع الحفاظ على كلمات المؤلف وأسلوبه كما هي.</p>
+          <h6 class="fw-bold text-primary mb-2">أبرز المحاور (22 فصلاً):</h6>
+          <ul class="text-muted mb-0">
+            <li>وصف البيانات.</li>
+            <li>اختبار الفروض.</li>
+            <li>دراسة العلاقات بين المتغيرات.</li>
+            <li>بناء المقاييس.</li>
+          </ul>
+        </div>
+        <div class="modal-footer">
+          <a href="downloads/spss-4th-edition.pdf" target="_blank" download="التحليل_الإحصائي_SPSS_ط4_ابوعلام.pdf" class="btn btn-danger btn-sm"><i class="bi bi-file-earmark-pdf me-1"></i> تحميل الكتاب PDF</a>
+          <a href="downloads/spss-4th-edition-files.zip" download="ملفات_بيانات_كتاب_SPSS_ط4.zip" class="btn btn-outline-danger btn-sm"><i class="bi bi-file-earmark-zip me-1"></i> ملفات البيانات</a>
+          <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">إغلاق</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- Citation Toast Notification -->
   <div class="toast-container">
     <div id="citationToast" class="toast align-items-center text-bg-dark border-0 shadow-lg" role="alert" aria-live="assertive" aria-atomic="true">
@@ -1219,7 +1287,7 @@
         booksPageSubtitle: "المكتبة الببليوغرافية الكاملة للمؤلفات المرجعية في مناهج البحث العلمي، التحليل الإحصائي وSPSS، القياس والتقويم النفسي، وسيكولوجية التعلم والذاكرة، مدعومة بالتوثيق الفوري (APA) وملخصات الفصول.",
         txtBooksCountSubtitle: "مرجعاً أكاديمياً منشوراً",
         searchPlaceholder: "ابحث باسم الكتاب، دار النشر، أو الموضوع...",
-        catBtnAll: "الكل (15)",
+        catBtnAll: "الكل (16)",
         catBtnMethods: "مناهج البحث العلمي",
         catBtnStats: "التحليل الإحصائي والتقويم",
         catBtnPsych: "سيكولوجية التعلم والذاكرة",
@@ -1258,7 +1326,7 @@
         booksPageSubtitle: "The comprehensive bibliography of canonical treatises in research methodology, statistical analysis with SPSS, psychometrics, learning psychology, and memory, featuring one-click APA citations and chapter synopses.",
         txtBooksCountSubtitle: "Published academic references",
         searchPlaceholder: "Search by book title, publisher, or subject...",
-        catBtnAll: "All Books (15)",
+        catBtnAll: "All Books (16)",
         catBtnMethods: "Research Methodology",
         catBtnStats: "Statistics & Assessment",
         catBtnPsych: "Learning & Memory Psychology",
@@ -1298,7 +1366,7 @@
         booksPageSubtitle: "Bilimsel araştırma yöntemleri, SPSS ile istatistiksel analiz, psikometri, eğitim psikolojisi ve bellek süreçleri alanındaki 15 temel eserin tam kataloğu, tek tıkla APA atıfı ve bölüm özetleriyle.",
         txtBooksCountSubtitle: "Yayımlanmış akademik başvuru eseri",
         searchPlaceholder: "Kitap adı, yayınevi veya konu ile arayın...",
-        catBtnAll: "Tümü (15)",
+        catBtnAll: "Tümü (16)",
         catBtnMethods: "Araştırma Yöntemleri",
         catBtnStats: "İstatistik ve Ölçme",
         catBtnPsych: "Öğrenme ve Bellek Psikolojisi",
