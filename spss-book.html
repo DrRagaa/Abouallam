@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" id="htmlRoot">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>التحليل الإحصائي للبيانات باستخدام برنامج SPSS – الطبعة الرابعة (SPSS 32) | أ.د. رجاء محمود أبو علام</title>
+  <meta name="description" content="كتاب التحليل الإحصائي للبيانات باستخدام برنامج SPSS للأستاذ الدكتور رجاء محمود أبو علام، الطبعة الرابعة 2026 محدّثة للإصدار IBM SPSS Statistics 32: شرح خطوة بخطوة لاختبار ’ت‘ وتحليل التباين والارتباط والانحدار ومربع كاي والإحصاء اللامعلمي والثبات والتحليل العاملي وتحليل التجمع. تحميل مجاني PDF مع ملفات التدريب.">
+  <meta name="keywords" content="SPSS, IBM SPSS Statistics 32, التحليل الإحصائي, تحليل البيانات, اختبار ت, تحليل التباين, ANOVA, MANOVA, ANCOVA, معامل الارتباط, الانحدار المتعدد, مربع كاي, الإحصاء اللامعلمي, الثبات, ألفا كرونباخ, التحليل العاملي, تحليل التجمع, التحليل التمييزي, رجاء محمود أبو علام, كتاب SPSS عربي, تحميل مجاني">
+  <meta name="author" content="رجاء محمود أبو علام">
+  <link rel="canonical" href="https://drragaa.github.io/Abouallam/spss-book.html">
+
+  <!-- Open Graph (WhatsApp, Facebook, LinkedIn previews) -->
+  <meta property="og:type" content="book">
+  <meta property="og:url" content="https://drragaa.github.io/Abouallam/spss-book.html">
+  <meta property="og:title" content="التحليل الإحصائي للبيانات باستخدام برنامج SPSS – الطبعة الرابعة">
+  <meta property="og:description" content="شرح عملي خطوة بخطوة للتحليل الإحصائي باستخدام IBM SPSS Statistics 32. تحميل مجاني مع ملفات التدريب.">
+  <meta property="og:image" content="https://drragaa.github.io/Abouallam/assets/spss-4th-edition-cover.jpg">
+  <meta property="og:locale" content="ar_AR">
+
+  <!-- Google Scholar (Highwire Press tags) -->
+  <meta name="citation_title" content="التحليل الإحصائي للبيانات باستخدام برنامج SPSS">
+  <meta name="citation_author" content="أبو علام، رجاء محمود">
+  <meta name="citation_publication_date" content="2026">
+  <meta name="citation_publisher" content="Zenodo">
+  <meta name="citation_language" content="ar">
+  <meta name="citation_doi" content="10.5281/zenodo.25485298">
+  <meta name="citation_pdf_url" content="https://drragaa.github.io/Abouallam/downloads/spss-4th-edition.pdf">
+  <meta name="citation_abstract_html_url" content="https://drragaa.github.io/Abouallam/spss-book.html">
+
+  <!-- Structured data for Google and AI systems -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://drragaa.github.io/Abouallam/spss-book.html#book",
+  "name": "التحليل الإحصائي للبيانات باستخدام برنامج SPSS",
+  "alternateName": "Statistical Data Analysis Using SPSS (4th edition)",
+  "author": {
+    "@type": "Person",
+    "name": "رجاء محمود أبو علام",
+    "alternateName": "Ragaa Mahmoud Abouallam",
+    "jobTitle": "أستاذ بمعهد الدراسات التربوية، جامعة القاهرة",
+    "url": "https://drragaa.github.io/Abouallam/cv.html"
+  },
+  "bookEdition": "الطبعة الرابعة",
+  "datePublished": "2026",
+  "inLanguage": "ar",
+  "numberOfPages": 605,
+  "bookFormat": "https://schema.org/EBook",
+  "isAccessibleForFree": true,
+  "publisher": {
+    "@type": "Organization",
+    "name": "Zenodo"
+  },
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.25485298"
+  },
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.25485298"
+  ],
+  "url": "https://drragaa.github.io/Abouallam/spss-book.html",
+  "image": "https://drragaa.github.io/Abouallam/assets/spss-4th-edition-cover.jpg",
+  "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "description": "كتاب التحليل الإحصائي للبيانات باستخدام برنامج SPSS للأستاذ الدكتور رجاء محمود أبو علام، الطبعة الرابعة 2026 محدّثة للإصدار IBM SPSS Statistics 32: شرح خطوة بخطوة لاختبار ’ت‘ وتحليل التباين والارتباط والانحدار ومربع كاي والإحصاء اللامعلمي والثبات والتحليل العاملي وتحليل التجمع. تحميل مجاني PDF مع ملفات التدريب.",
+  "about": [
+    "SPSS",
+    "Statistics",
+    "Data analysis",
+    "Educational and psychological research"
+  ],
+  "hasPart": [
+    {
+      "@type": "Chapter",
+      "position": 1,
+      "name": "تحليل البيانات والبحث العلمي",
+      "url": "https://drragaa.github.io/Abouallam/spss-book.html#chapter-1"
+    },
+    {
+      "@type": "Chapter",
+      "position": 2,
+      "name": "تحليل البيانات باستخدام الحاسب الآلي",
+      "url": "https://drragaa.github.io/Abouallam/spss-book.html#chapter-2"
+    },
+    {
+      "@type": "Chapter",
+      "position": 3,
+      "name": "تعديل البيانات",
+      "url": "https://drragaa.github.io/Abouallam/spss-book.html#chapter-3"
+    },
+    {
+      "@type": "Chapter",
+      "position": 4,
+      "name": "استكشاف البيانات",
+      "url": "https://drragaa.github.io/Abouallam/spss-book.html#chapter-4"
+    },
+    {
+      "@type": "Chapter",
+      "position": 5,
+      "name": "وصف البيانات",
+      "url": "https://drragaa.github.io/Abouallam/spss-book.html#chapter-5"
+    },
+    {
+      "@type": "Chapter",
+      "position": 6,
+      "name": "دراسة الفروق بين متوسطين",
+      "url": "https://drragaa.github.io/Abouallam/spss-book.html#chapter-6"
+    },
+    {
+      "@type": "Chapter",
+      "position": 7,
+      "name": "دراسة الفروق بين أكثر من متوسطين",
+      "url": "https://drragaa.github.io/Abouallam/spss-book.html#chapter-7"
+    },
+    {
+      "@type": "Chapter",
+      "position": 8,
+      "name": "تحليل التباين الثنائي (بين المجموعات)",
+      "url": "https://drragaa.github.io/Abouallam/spss-book.html#chapter-8"
+    },
+    {
+      "@type": "Chapter",
+      "position": 9,
+      "name": "تحليل التباين داخل المجموعات",
+      "url": "https://drragaa.github.io/Abouallam/spss-book.html#chapter-9"
+    },
+    {
+      "@type": "Chapter",
+      "position": 10,
+      "name": "تحليل التباين المختلط",
+      "url": "https://drragaa.github.io/Abouallam/spss-book.html#chapter-10"
+    },
+    {
+      "@type": "Chapter",
+      "position": 11,
+      "name": "تحليل التغاير الأحادي",
+      "url": "https://drragaa.github.io/Abouallam/spss-book.html#chapter-11"
+    },
+    {
+      "@type": "Chapter",
+      "position": 12,
+      "name": "تحليل التباين المتعدد",
+      "url": "https://drragaa.github.io/Abouallam/spss-book.html#chapter-12"
+    },
+    {
+      "@type": "Chapter",
+      "position": 13,
+      "name": "التحليل التمييزي",
+      "url": "https://drragaa.github.io/Abouallam/spss-book.html#chapter-13"
+    },
+    {
+      "@type": "Chapter",
+      "position": 14,
+      "name": "اختبار مربع كاي للاستقلالية",
+      "url": "https://drragaa.github.io/Abouallam/spss-book.html#chapter-14"
+    },
+    {
+      "@type": "Chapter",
+      "position": 15,
+      "name": "الإحصاء اللامعلمي",
+      "url": "https://drragaa.github.io/Abouallam/spss-book.html#chapter-15"
+    },
+    {
+      "@type": "Chapter",
+      "position": 16,
+      "name": "معامل الارتباط",
+      "url": "https://drragaa.github.io/Abouallam/spss-book.html#chapter-16"
+    },
+    {
+      "@type": "Chapter",
+      "position": 17,
+      "name": "الارتباط الجزئي",
+      "url": "https://drragaa.github.io/Abouallam/spss-book.html#chapter-17"
+    },
+    {
+      "@type": "Chapter",
+      "position": 18,
+      "name": "الانحدار البسيط",
+      "url": "https://drragaa.github.io/Abouallam/spss-book.html#chapter-18"
+    },
+    {
+      "@type": "Chapter",
+      "position": 19,
+      "name": "الانحدار المتعدد",
+      "url": "https://drragaa.github.io/Abouallam/spss-book.html#chapter-19"
+    },
+    {
+      "@type": "Chapter",
+      "position": 20,
+      "name": "تقويم الخصائص الإحصائية للمقاييس",
+      "url": "https://drragaa.github.io/Abouallam/spss-book.html#chapter-20"
+    },
+    {
+      "@type": "Chapter",
+      "position": 21,
+      "name": "التحليل العاملي",
+      "url": "https://drragaa.github.io/Abouallam/spss-book.html#chapter-21"
+    },
+    {
+      "@type": "Chapter",
+      "position": 22,
+      "name": "تحليل التجمع",
+      "url": "https://drragaa.github.io/Abouallam/spss-book.html#chapter-22"
+    }
+  ],
+  "workExample": [
+    {
+      "@type": "Book",
+      "bookFormat": "https://schema.org/EBook",
+      "encodingFormat": "application/pdf",
+      "url": "https://drragaa.github.io/Abouallam/downloads/spss-4th-edition.pdf",
+      "isAccessibleForFree": true
+    }
+  ]
+}
+  </script>
+
+  <!-- Bootstrap 5.3 CSS (RTL default for Arabic) -->
+  <link id="bootstrapCss" rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --academic-navy: #0d1b2a;
+      --academic-navy-light: #1b263b;
+      --academic-gold: #c5a059;
+      --academic-gold-light: #dfba73;
+      --card-bg: #ffffff;
+    }
+
+    body {
+      font-family: 'Cairo', 'Inter', sans-serif;
+      background-color: #f8f9fa;
+      color: #2b2d42;
+    }
+
+    html[dir="ltr"] .brand-font {
+      font-family: 'Cinzel', serif;
+      letter-spacing: 0.5px;
+    }
+
+    .page-header {
+      background: linear-gradient(135deg, #0d1b2a 0%, #1b263b 100%);
+      color: #ffffff;
+      border-bottom: 3px solid var(--academic-gold);
+    }
+
+    .gold-accent {
+      color: var(--academic-gold);
+    }
+
+    .book-card {
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid rgba(0,0,0,0.06);
+      background-color: #ffffff;
+    }
+
+    .book-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 0.85rem 1.85rem rgba(13, 27, 42, 0.1) !important;
+    }
+
+    .cover-wrapper {
+      height: 250px;
+      background: linear-gradient(145deg, #101c2c, #1f2f45);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-bottom: 3px solid var(--academic-gold);
+      padding: 0.85rem;
+    }
+
+    .book-cover-img {
+      max-height: 220px;
+      width: auto;
+      max-width: 90%;
+      object-fit: contain;
+      border-radius: 6px;
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.35);
+      transition: transform 0.3s ease;
+    }
+
+    .book-card:hover .book-cover-img {
+      transform: scale(1.03);
+    }
+
+    .fallback-cover {
+      height: 220px;
+      width: 160px;
+      border-radius: 6px;
+      background: linear-gradient(135deg, #1b263b, #0d1b2a);
+      border: 2px dashed rgba(197, 160, 89, 0.5);
+      color: #ffffff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    .filter-btn {
+      border-radius: 20px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+
+    .filter-btn.active {
+      background-color: var(--academic-navy) !important;
+      color: #ffffff !important;
+      border-color: var(--academic-navy) !important;
+      box-shadow: 0 4px 10px rgba(13, 27, 42, 0.25);
+    }
+
+    .lang-btn {
+      cursor: pointer;
+      font-size: 0.88rem;
+    }
+
+    .lang-btn.active {
+      background-color: var(--academic-gold) !important;
+      color: #000000 !important;
+      border-color: var(--academic-gold) !important;
+      font-weight: 700;
+    }
+
+    .toast-container {
+      position: fixed;
+      bottom: 25px;
+      left: 25px;
+      z-index: 1080;
+    }
+    html[dir="ltr"] .toast-container {
+      left: auto;
+      right: 25px;
+    }
+
+    /* ---- spss-book.html ---- */
+    .hero-cover { max-width: 260px; width: 100%; border-radius: 8px; box-shadow: 0 12px 28px rgba(0,0,0,.35); }
+    .info-table th { width: 38%; color: var(--academic-navy); font-weight: 700; }
+    .section-title { color: var(--academic-navy); border-bottom: 3px solid var(--academic-gold); padding-bottom: .4rem; display: inline-block; }
+    .part-title { color: var(--academic-navy); font-weight: 800; margin-top: 2rem; }
+    .chapter-card { border-radius: 12px; border: 1px solid rgba(0,0,0,.06); border-right: 4px solid var(--academic-gold); background: #fff; scroll-margin-top: 90px; }
+    .chapter-num { display:inline-flex; align-items:center; justify-content:center; width: 2.1rem; height: 2.1rem; border-radius: 50%;
+                   background: var(--academic-navy); color: #fff; font-weight: 700; font-size: .95rem; flex-shrink: 0; }
+    .cite-box { background: #fff; border: 1px solid rgba(0,0,0,.08); border-radius: 10px; }
+    .cite-box pre { white-space: pre-wrap; direction: ltr; text-align: left; font-size: .85rem; margin: 0; }
+    .toc a { text-decoration: none; }
+    .page-header .breadcrumb-item + .breadcrumb-item::before { color: rgba(255,255,255,.5); }
+  </style>
+</head>
+<body>
+  <!-- ============================================== -->
+  <!-- NAVIGATION BAR                                -->
+  <!-- ============================================== -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top" style="background-color: var(--academic-navy);">
+    <div class="container">
+      <a class="navbar-brand brand-font fw-bold d-flex align-items-center gap-2" href="index.html">
+        <i class="bi bi-mortarboard-fill gold-accent fs-4"></i>
+        <span id="navBrand">أ.د. رجاء محمود أبو علام</span>
+      </a>
+      
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" id="navHome" href="index.html">الرئيسية</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" id="navCv" href="cv.html">السيرة الأكاديمية (CV)</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" id="navBooks" href="books.html">المؤلفات والكتب</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" id="navResearch" href="research.html">الأبحاث والدراسات</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" id="navAssessments" href="assessments.html">تقنين المقاييس</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" id="navHonors" href="honors.html">الجوائز والتكريمات</a>
+          </li>
+          
+        </ul>
+
+        <!-- Language Switcher Controls 
+        <div class="btn-group" role="group" aria-label="Language Selector">
+          <button type="button" class="btn btn-outline-light btn-sm lang-btn active" onclick="switchLanguage('ar')">العربية</button>
+          <button type="button" class="btn btn-outline-light btn-sm lang-btn" onclick="switchLanguage('en')">English</button>
+          <button type="button" class="btn btn-outline-light btn-sm lang-btn" onclick="switchLanguage('tr')">Türkçe</button>
+        </div>
+-->
+      </div>
+    </div>
+  </nav>
+  <!-- ============================================== -->
+  <!-- PAGE HEADER                                    -->
+  <!-- ============================================== -->
+  <header class="page-header py-5">
+    <div class="container py-lg-3">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb small mb-3">
+          <li class="breadcrumb-item"><a href="index.html" class="text-white-50">الرئيسية</a></li>
+          <li class="breadcrumb-item"><a href="books.html" class="text-white-50">المؤلفات والكتب</a></li>
+          <li class="breadcrumb-item active text-white" aria-current="page">التحليل الإحصائي باستخدام SPSS</li>
+        </ol>
+      </nav>
+      <div class="row align-items-center gy-4">
+        <div class="col-lg-8">
+          <span class="badge rounded-pill text-bg-warning px-3 py-2 text-dark fw-bold mb-3">الطبعة الرابعة 2026 &bull; محدّثة للإصدار IBM SPSS Statistics 32</span>
+          <h1 class="display-6 fw-bold brand-font mb-3">التحليل الإحصائي للبيانات باستخدام برنامج SPSS</h1>
+          <p class="lead opacity-90 mb-4" style="font-size: 1.1rem; line-height: 1.9;">
+            تأليف الأستاذ الدكتور رجاء محمود أبو علام – رحمه الله. دليل عملي يأخذ بيد الباحث في تحليل بيانات بحثه خطوة بخطوة باستخدام برنامج SPSS، من إدخال البيانات إلى تفسير النتائج وكتابتها. متاح للتحميل المجاني.
+          </p>
+          <div class="d-flex flex-wrap gap-2">
+            <a href="downloads/spss-4th-edition.pdf" download="التحليل_الإحصائي_SPSS_ط4_أبوعلام.pdf" class="btn btn-danger fw-semibold"><i class="bi bi-file-earmark-pdf me-1"></i> تحميل الكتاب PDF</a>
+            <a href="downloads/spss-4th-edition-files.zip" download="ملفات_تدريب_كتاب_SPSS_ط4.zip" class="btn btn-outline-light fw-semibold"><i class="bi bi-file-earmark-zip me-1"></i> ملفات التدريب</a>
+            <a href="https://doi.org/10.5281/zenodo.25485298" target="_blank" rel="noopener" class="btn btn-outline-warning fw-semibold"><i class="bi bi-link-45deg me-1"></i> صفحة الكتاب على Zenodo</a>
+          </div>
+        </div>
+        <div class="col-lg-4 text-center">
+          <img src="assets/spss-4th-edition-cover.jpg" alt="غلاف كتاب التحليل الإحصائي للبيانات باستخدام برنامج SPSS – الطبعة الرابعة" class="hero-cover" width="260" height="347">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============================================== -->
+  <!-- MAIN CONTENT                                   -->
+  <!-- ============================================== -->
+  <main class="py-5">
+    <div class="container">
+      <div class="row g-5">
+
+        <!-- Side column: book details -->
+        <aside class="col-lg-4 order-lg-2">
+          <div class="card shadow-sm border-0 mb-4">
+            <div class="card-body p-4">
+              <h2 class="h6 fw-bold mb-3"><i class="bi bi-info-circle gold-accent me-1"></i> بيانات الكتاب</h2>
+              <table class="table table-sm info-table small mb-0">
+                <tbody>
+                  <tr><th>المؤلف</th><td><a href="cv.html">أ.د. رجاء محمود أبو علام</a></td></tr>
+                  <tr><th>الطبعة</th><td>الرابعة، 2026</td></tr>
+                  <tr><th>الطبعات السابقة</th><td>2002، 2006، 2009</td></tr>
+                  <tr><th>الإصدار المعتمد</th><td>IBM SPSS Statistics 32</td></tr>
+                  <tr><th>عدد الصفحات</th><td>605 صفحات، 22 فصلا</td></tr>
+                  <tr><th>اللغة</th><td>العربية</td></tr>
+                  <tr><th>DOI</th><td><a href="https://doi.org/10.5281/zenodo.25485298" target="_blank" rel="noopener" dir="ltr">10.5281/zenodo.25485298</a></td></tr>
+                  <tr><th>الترخيص</th><td><a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.ar" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a></td></tr>
+                  <tr><th>التحديث</th><td>تلاميذ المؤلف وأسرته</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="card shadow-sm border-0 mb-4">
+            <div class="card-body p-4">
+              <h2 class="h6 fw-bold mb-3"><i class="bi bi-list-ol gold-accent me-1"></i> الفهرس</h2>
+              <ol class="toc small list-unstyled mb-0">
+            <li class="mb-1"><a href="#chapter-1">الفصل 1: تحليل البيانات والبحث العلمي</a></li>
+            <li class="mb-1"><a href="#chapter-2">الفصل 2: تحليل البيانات باستخدام الحاسب الآلي</a></li>
+            <li class="mb-1"><a href="#chapter-3">الفصل 3: تعديل البيانات</a></li>
+            <li class="mb-1"><a href="#chapter-4">الفصل 4: استكشاف البيانات</a></li>
+            <li class="mb-1"><a href="#chapter-5">الفصل 5: وصف البيانات</a></li>
+            <li class="mb-1"><a href="#chapter-6">الفصل 6: دراسة الفروق بين متوسطين</a></li>
+            <li class="mb-1"><a href="#chapter-7">الفصل 7: دراسة الفروق بين أكثر من متوسطين</a></li>
+            <li class="mb-1"><a href="#chapter-8">الفصل 8: تحليل التباين الثنائي (بين المجموعات)</a></li>
+            <li class="mb-1"><a href="#chapter-9">الفصل 9: تحليل التباين داخل المجموعات</a></li>
+            <li class="mb-1"><a href="#chapter-10">الفصل 10: تحليل التباين المختلط</a></li>
+            <li class="mb-1"><a href="#chapter-11">الفصل 11: تحليل التغاير الأحادي</a></li>
+            <li class="mb-1"><a href="#chapter-12">الفصل 12: تحليل التباين المتعدد</a></li>
+            <li class="mb-1"><a href="#chapter-13">الفصل 13: التحليل التمييزي</a></li>
+            <li class="mb-1"><a href="#chapter-14">الفصل 14: اختبار مربع كاي للاستقلالية</a></li>
+            <li class="mb-1"><a href="#chapter-15">الفصل 15: الإحصاء اللامعلمي</a></li>
+            <li class="mb-1"><a href="#chapter-16">الفصل 16: معامل الارتباط</a></li>
+            <li class="mb-1"><a href="#chapter-17">الفصل 17: الارتباط الجزئي</a></li>
+            <li class="mb-1"><a href="#chapter-18">الفصل 18: الانحدار البسيط</a></li>
+            <li class="mb-1"><a href="#chapter-19">الفصل 19: الانحدار المتعدد</a></li>
+            <li class="mb-1"><a href="#chapter-20">الفصل 20: تقويم الخصائص الإحصائية للمقاييس</a></li>
+            <li class="mb-1"><a href="#chapter-21">الفصل 21: التحليل العاملي</a></li>
+            <li class="mb-1"><a href="#chapter-22">الفصل 22: تحليل التجمع</a></li>
+              </ol>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Main column -->
+        <div class="col-lg-8 order-lg-1">
+
+          <section class="mb-5" id="about">
+            <h2 class="h4 fw-bold section-title mb-3">عن الكتاب</h2>
+            <p style="line-height: 2;">كتاب يأخذ بيد الباحث في تحليل بيانات بحثه خطوة بخطوة، بدءا من إدخال البيانات في البرنامج ومرورا بمعالجتها وتحليلها، وانتهاء بتفسير النتائج وكتابتها. ألفه الأستاذ الدكتور رجاء محمود أبو علام لطلبة الدراسات العليا والباحثين في العلوم النفسية والتربوية والسلوكية، بعد أن رأى من خلال إشرافه على رسائل الماجستير والدكتوراه ما يعانيه الطلبة في تحليل بياناتهم وتفسير نتائجهم.</p>
+            <p style="line-height: 2;">ويبدأ كل فصل بتعريف بأسس الأسلوب الإحصائي ومسلماته، ثم يشرح طريقة تنفيذه في البرنامج بطريقة التأشير والضغط وبالأوامر اللغوية (Syntax)، ثم يعرض النتائج ويفسرها. ومعظم الأمثلة مأخوذة من بيانات بحوث حقيقية، وملفات بياناتها متاحة للتحميل حتى يتدرب القارئ عليها بنفسه.</p>
+            <p style="line-height: 2;">وفي هذه الطبعة حدّث تلاميذ المؤلف وأسرته جميع الخطوات والصور التوضيحية والأوامر اللغوية وفقا للإصدار 32 من البرنامج، مع الحفاظ على كلمات المؤلف وأسلوبه ومنهجه كما هي.</p>
+          </section>
+
+          <section class="mb-5" id="contents">
+            <h2 class="h4 fw-bold section-title mb-2">محتويات الكتاب</h2>
+            <p class="text-muted small">22 فصلا في خمسة أقسام. يمكنك الانتقال إلى أي فصل من الفهرس.</p>
+
+          <h3 class="part-title h5">القسم الأول: مقدمة</h3>
+          <article class="chapter-card shadow-sm p-3 p-md-4 mb-3" id="chapter-1">
+            <div class="d-flex align-items-center gap-3 mb-2">
+              <span class="chapter-num">1</span>
+              <h4 class="h6 fw-bold mb-0">الفصل 1: تحليل البيانات والبحث العلمي</h4>
+            </div>
+            <p class="text-secondary mb-0" style="line-height: 1.95;">يضع هذا الفصل التحليل الإحصائي في موضعه من خطوات البحث العلمي: من النظرية والفرض والتعريف الإجرائي للمفاهيم، إلى اختيار العينة وجمع البيانات وتحليلها وتفسير النتائج. ويراجع مستويات القياس ومقاييس النزعة المركزية والتشتت والتوزيعات التكرارية، ويقدم مرشدا لاختيار الأسلوب الإحصائي المناسب حسب نوع البيانات وعدد المجموعات.</p>
+          </article>
+          <article class="chapter-card shadow-sm p-3 p-md-4 mb-3" id="chapter-2">
+            <div class="d-flex align-items-center gap-3 mb-2">
+              <span class="chapter-num">2</span>
+              <h4 class="h6 fw-bold mb-0">الفصل 2: تحليل البيانات باستخدام الحاسب الآلي</h4>
+            </div>
+            <p class="text-secondary mb-0" style="line-height: 1.95;">مدخل عملي إلى برنامج IBM SPSS Statistics 32: جولة في شاشة البرنامج، وإدخال البيانات في محرر البيانات، وتسمية المتغيرات وتحديد أنواعها ومستويات قياسها في عرض المتغيرات، ثم تنفيذ التحليل بطريقة التأشير والضغط وبالأوامر اللغوية (Syntax)، ومراجعة النتائج وتعديلها في نافذة المخرجات.</p>
+          </article>
+          <article class="chapter-card shadow-sm p-3 p-md-4 mb-3" id="chapter-3">
+            <div class="d-flex align-items-center gap-3 mb-2">
+              <span class="chapter-num">3</span>
+              <h4 class="h6 fw-bold mb-0">الفصل 3: تعديل البيانات</h4>
+            </div>
+            <p class="text-secondary mb-0" style="line-height: 1.95;">يشرح كيف نعدّل البيانات قبل التحليل باستخدام قائمتي Data وTransform: حساب متغير جديد بالأمر Compute Variable (مثل جمع مفردات اختبار للحصول على الدرجة الكلية)، وإعادة الترميز Recode وعكس المفردات السالبة، وتقسيم العينة إلى مجموعات بنقاط قطع، واختيار جزء من الحالات بالأمر Select Cases. والمثال من ملف درجات اختبار الاستعداد (Aptitude.sav).</p>
+          </article>
+
+          <h3 class="part-title h5">القسم الثاني: التحليل الوصفي للبيانات</h3>
+          <article class="chapter-card shadow-sm p-3 p-md-4 mb-3" id="chapter-4">
+            <div class="d-flex align-items-center gap-3 mb-2">
+              <span class="chapter-num">4</span>
+              <h4 class="h6 fw-bold mb-0">الفصل 4: استكشاف البيانات</h4>
+            </div>
+            <p class="text-secondary mb-0" style="line-height: 1.95;">الخطوة الأولى في أي تحليل: التعرف على شكل البيانات بالرسوم البيانية (المدرج التكراري، والصندوق ذو العارضتين، وشكل التبعثر)، والتحقق من مسلمات الإحصاء المعلمي قبل استخدامه، ومنها اعتدال التوزيع باختباري كولموجروف-سميرنوف وشابيرو-ويلك وتجانس التباين، مع بيان ما يمكن عمله عند انتهاك هذه المسلمات.</p>
+          </article>
+          <article class="chapter-card shadow-sm p-3 p-md-4 mb-3" id="chapter-5">
+            <div class="d-flex align-items-center gap-3 mb-2">
+              <span class="chapter-num">5</span>
+              <h4 class="h6 fw-bold mb-0">الفصل 5: وصف البيانات</h4>
+            </div>
+            <p class="text-secondary mb-0" style="line-height: 1.95;">الإحصاء الوصفي في SPSS: التوزيعات التكرارية والنسب المئوية، ومقاييس النزعة المركزية (المتوسط والوسيط والمنوال) والتشتت (المدى والانحراف المعياري)، والمدرجات التكرارية، باستخدام الأمرين Frequencies وDescriptives. والمثال درجات ثلاثين طالبا وطالبة في امتحان الإحصاء النفسي.</p>
+          </article>
+
+          <h3 class="part-title h5">القسم الثالث: اختبار الفروض</h3>
+          <article class="chapter-card shadow-sm p-3 p-md-4 mb-3" id="chapter-6">
+            <div class="d-flex align-items-center gap-3 mb-2">
+              <span class="chapter-num">6</span>
+              <h4 class="h6 fw-bold mb-0">الفصل 6: دراسة الفروق بين متوسطين</h4>
+            </div>
+            <p class="text-secondary mb-0" style="line-height: 1.95;">اختبار ’ت‘ (t-test) بأنواعه الثلاثة: لعينة واحدة لمقارنة متوسط العينة بقيمة ثابتة (مثل مقارنة متوسط الذكاء بالقيمة 100)، ولعينتين مستقلتين لمقارنة مجموعتين (مثل أثر طريقة التدريس على التحصيل في اللغة العربية)، ولعينتين مرتبطتين لمقارنة القياس القبلي بالبعدي، مع اختبار ليفين لتجانس التباين وحساب حجم الأثر.</p>
+          </article>
+          <article class="chapter-card shadow-sm p-3 p-md-4 mb-3" id="chapter-7">
+            <div class="d-flex align-items-center gap-3 mb-2">
+              <span class="chapter-num">7</span>
+              <h4 class="h6 fw-bold mb-0">الفصل 7: دراسة الفروق بين أكثر من متوسطين</h4>
+            </div>
+            <p class="text-secondary mb-0" style="line-height: 1.95;">تحليل التباين الأحادي (One-Way ANOVA) لمقارنة متوسطات ثلاث مجموعات أو أكثر: المبادئ الأساسية للتحليل، والعوامل الثابتة والعشوائية، والمقارنات المخططة مسبقا (Contrasts) والاختبارات التتبعية مثل اختبار توكي (Tukey HSD)، ومرشد لاختيار نوع تحليل التباين المناسب. والمثال مقارنة النوم العميق لدى أطفال بأنماط تعلق مختلفة.</p>
+          </article>
+          <article class="chapter-card shadow-sm p-3 p-md-4 mb-3" id="chapter-8">
+            <div class="d-flex align-items-center gap-3 mb-2">
+              <span class="chapter-num">8</span>
+              <h4 class="h6 fw-bold mb-0">الفصل 8: تحليل التباين الثنائي (بين المجموعات)</h4>
+            </div>
+            <p class="text-secondary mb-0" style="line-height: 1.95;">تحليل التباين العاملي لمتغيرين مستقلين (Two-Way ANOVA): اختبار المؤثرات الرئيسية لكل عامل والتفاعل بينهما باستخدام النموذج الخطي العام (GLM)، وتفسير جدول تحليل التباين، والاختبارات التتبعية، ورسم التفاعل. والمثال أثر النوع وطريقة التدريس معا على درجات الطلاب.</p>
+          </article>
+          <article class="chapter-card shadow-sm p-3 p-md-4 mb-3" id="chapter-9">
+            <div class="d-flex align-items-center gap-3 mb-2">
+              <span class="chapter-num">9</span>
+              <h4 class="h6 fw-bold mb-0">الفصل 9: تحليل التباين داخل المجموعات</h4>
+            </div>
+            <p class="text-secondary mb-0" style="line-height: 1.95;">تحليل التباين مع إعادة القياس (Repeated Measures ANOVA) عندما يُقاس الأفراد أنفسهم في جميع الظروف أو على فترات زمنية، مع اختبار مسلم الكروية وتفسير النتائج والمقارنات بين الظروف. والمثال قياس معدل ضربات القلب لعشرين مشاركا في خمسة ظروف للاسترخاء.</p>
+          </article>
+          <article class="chapter-card shadow-sm p-3 p-md-4 mb-3" id="chapter-10">
+            <div class="d-flex align-items-center gap-3 mb-2">
+              <span class="chapter-num">10</span>
+              <h4 class="h6 fw-bold mb-0">الفصل 10: تحليل التباين المختلط</h4>
+            </div>
+            <p class="text-secondary mb-0" style="line-height: 1.95;">التصميم المختلط الذي يجمع بين متغير مستقل بين المجموعات وآخر داخل المجموعات (Mixed ANOVA)، ومسلماته وطريقة تنفيذه وتفسير المؤثرات الرئيسية والتفاعل. والمثال مقارنة طلبة الهندسة وطلبة علم النفس في إدراك الأشكال الهندسية (المثلث والمربع والمستطيل).</p>
+          </article>
+          <article class="chapter-card shadow-sm p-3 p-md-4 mb-3" id="chapter-11">
+            <div class="d-flex align-items-center gap-3 mb-2">
+              <span class="chapter-num">11</span>
+              <h4 class="h6 fw-bold mb-0">الفصل 11: تحليل التغاير الأحادي</h4>
+            </div>
+            <p class="text-secondary mb-0" style="line-height: 1.95;">تحليل التغاير (ANCOVA) لمقارنة متوسطات المجموعات مع ضبط أثر متغير مصاحب، كدرجات الاختبار القبلي، بهدف تجنب التحيز وخفض تباين الخطأ. ويشمل اختبار مسلم تجانس ميل خطوط الانحدار والاختبارات التتبعية. والمثال أثر طريقة التدريس على التحصيل في اللغة العربية مع ضبط الاختبار القبلي.</p>
+          </article>
+          <article class="chapter-card shadow-sm p-3 p-md-4 mb-3" id="chapter-12">
+            <div class="d-flex align-items-center gap-3 mb-2">
+              <span class="chapter-num">12</span>
+              <h4 class="h6 fw-bold mb-0">الفصل 12: تحليل التباين المتعدد</h4>
+            </div>
+            <p class="text-secondary mb-0" style="line-height: 1.95;">تحليل التباين المتعدد (MANOVA) عندما يكون لدينا أكثر من متغير تابع: اختبار الفروق بين المجموعات على التجميع الخطي للمتغيرات التابعة، ومؤشرات مثل لامدا ويلكس، ثم تحليلات التباين الأحادية التتبعية. والمثال مقارنة ثلاث طرق للاستذكار (الكتابة والتفكير والتحدث) في درجات التذكر والتطبيق.</p>
+          </article>
+          <article class="chapter-card shadow-sm p-3 p-md-4 mb-3" id="chapter-13">
+            <div class="d-flex align-items-center gap-3 mb-2">
+              <span class="chapter-num">13</span>
+              <h4 class="h6 fw-bold mb-0">الفصل 13: التحليل التمييزي</h4>
+            </div>
+            <p class="text-secondary mb-0" style="line-height: 1.95;">التحليل التمييزي (Discriminant Analysis) لتصنيف الأفراد في جماعات أو للتمييز بين الجماعات على أساس تجميع خطي لعدة مقاييس، وغالبا ما يُستخدم بعد الحصول على نتيجة دالة في تحليل التباين المتعدد. ويشمل اختبار Box's M ونسب التصنيف الصحيح. والمثال التمييز بين مدارس عالية الفاعلية ومدارس أقل فاعلية بناء على دافعية الإنجاز والاتجاه نحو المدرسة والتحصيل.</p>
+          </article>
+          <article class="chapter-card shadow-sm p-3 p-md-4 mb-3" id="chapter-14">
+            <div class="d-flex align-items-center gap-3 mb-2">
+              <span class="chapter-num">14</span>
+              <h4 class="h6 fw-bold mb-0">الفصل 14: اختبار مربع كاي للاستقلالية</h4>
+            </div>
+            <p class="text-secondary mb-0" style="line-height: 1.95;">اختبار مربع كاي (Chi-Square) لاختبار العلاقة بين متغيرين تصنيفيين باستخدام جداول التقاطع (Crosstabs)، وهو من أكثر الاختبارات استخداما في العلوم الاجتماعية والتربوية لأنه لا يتطلب مسلمات حول شكل التوزيع. والمثال العلاقة بين تكرار زيارات الأهل لنزلاء إحدى دور الرعاية ونوع المعاملة التي يلقونها.</p>
+          </article>
+          <article class="chapter-card shadow-sm p-3 p-md-4 mb-3" id="chapter-15">
+            <div class="d-flex align-items-center gap-3 mb-2">
+              <span class="chapter-num">15</span>
+              <h4 class="h6 fw-bold mb-0">الفصل 15: الإحصاء اللامعلمي</h4>
+            </div>
+            <p class="text-secondary mb-0" style="line-height: 1.95;">البدائل اللامعلمية عندما لا تتحقق مسلمات الإحصاء المعلمي: مربع كاي لعينة واحدة، واختبار ذي الحدين، واختبار الدورات، واختبار كولموجروف-سميرنوف لعينة واحدة، واختبار مان-ويتني لعينتين مستقلتين، واختبارا الإشارة وويلكوكسون لعينتين مرتبطتين، واختبار كروسكال-واليس واختبار الوسيط لعدة عينات، وتحليل التباين لفريدمان.</p>
+          </article>
+
+          <h3 class="part-title h5">القسم الرابع: دراسة العلاقات</h3>
+          <article class="chapter-card shadow-sm p-3 p-md-4 mb-3" id="chapter-16">
+            <div class="d-flex align-items-center gap-3 mb-2">
+              <span class="chapter-num">16</span>
+              <h4 class="h6 fw-bold mb-0">الفصل 16: معامل الارتباط</h4>
+            </div>
+            <p class="text-secondary mb-0" style="line-height: 1.95;">معامل ارتباط بيرسون لقياس قوة العلاقة الخطية بين متغيرين كميين واتجاهها، واختبار دلالته، ومصفوفة الارتباطات بين عدة متغيرات، مع الإشارة إلى معاملي سبيرمان وكندال. والمثال العلاقات بين ممارسة الرياضة وتقدير الذات والرضا والضغوط ونسبة الذكاء.</p>
+          </article>
+          <article class="chapter-card shadow-sm p-3 p-md-4 mb-3" id="chapter-17">
+            <div class="d-flex align-items-center gap-3 mb-2">
+              <span class="chapter-num">17</span>
+              <h4 class="h6 fw-bold mb-0">الفصل 17: الارتباط الجزئي</h4>
+            </div>
+            <p class="text-secondary mb-0" style="line-height: 1.95;">الارتباط الجزئي لقياس العلاقة الصافية بين متغيرين بعد استبعاد أثر متغير ثالث يُشك في تأثيره عليهما. والمثال العلاقة بين التحصيل في اللغة العربية ومفهوم الذات بعد ضبط أثر الذكاء.</p>
+          </article>
+          <article class="chapter-card shadow-sm p-3 p-md-4 mb-3" id="chapter-18">
+            <div class="d-flex align-items-center gap-3 mb-2">
+              <span class="chapter-num">18</span>
+              <h4 class="h6 fw-bold mb-0">الفصل 18: الانحدار البسيط</h4>
+            </div>
+            <p class="text-secondary mb-0" style="line-height: 1.95;">الانحدار الخطي البسيط للتنبؤ بمتغير محك (ص) من متغير منبئ واحد (س): بناء معادلة الانحدار، وتقدير دقة التنبؤ بمعامل التحديد، واختبار دلالة الميل، ورسم خط الانحدار على شكل التبعثر. والمثال التنبؤ بالدرجة الكلية لأطفال الصف الثاني الابتدائي من عدد ساعات الاستذكار الأسبوعية.</p>
+          </article>
+          <article class="chapter-card shadow-sm p-3 p-md-4 mb-3" id="chapter-19">
+            <div class="d-flex align-items-center gap-3 mb-2">
+              <span class="chapter-num">19</span>
+              <h4 class="h6 fw-bold mb-0">الفصل 19: الانحدار المتعدد</h4>
+            </div>
+            <p class="text-secondary mb-0" style="line-height: 1.95;">الانحدار المتعدد للتنبؤ بمتغير محك من عدة متغيرات منبئة: تفسير أوزان الانحدار المعيارية وغير المعيارية ومعامل التحديد، وطرق إدخال المتغيرات (Enter وStepwise)، والمقارنة بين النماذج بالانحدار الهرمي. والمثال التنبؤ بنمو الطفل من الدعم الاجتماعي والحالة المزاجية والبيئة المنزلية.</p>
+          </article>
+
+          <h3 class="part-title h5">القسم الخامس: بناء المقاييس</h3>
+          <article class="chapter-card shadow-sm p-3 p-md-4 mb-3" id="chapter-20">
+            <div class="d-flex align-items-center gap-3 mb-2">
+              <span class="chapter-num">20</span>
+              <h4 class="h6 fw-bold mb-0">الفصل 20: تقويم الخصائص الإحصائية للمقاييس</h4>
+            </div>
+            <p class="text-secondary mb-0" style="line-height: 1.95;">الأدوات الإحصائية لبناء الاختبارات والمقاييس: تحليل مفردات الاختبار وفعالية البدائل، وتحليل مفردات المقاييس أحادية البعد ومتعددة الأبعاد، وحساب الثبات بطريقة ألفا كرونباخ وبطريقة التجزئة النصفية، مع تحويل المفردات عند الحاجة. والأمثلة من اختبار في مناهج البحث ومقياس لطرق تعامل المدرسين مع الطلاب.</p>
+          </article>
+          <article class="chapter-card shadow-sm p-3 p-md-4 mb-3" id="chapter-21">
+            <div class="d-flex align-items-center gap-3 mb-2">
+              <span class="chapter-num">21</span>
+              <h4 class="h6 fw-bold mb-0">الفصل 21: التحليل العاملي</h4>
+            </div>
+            <p class="text-secondary mb-0" style="line-height: 1.95;">التحليل العاملي الاستكشافي لخفض عدد كبير من المتغيرات إلى عدد أقل من العوامل: استخلاص العوامل، وتحديد عددها بالجذر الكامن والمنحنى الانحداري (Scree)، والتدوير المتعامد (Varimax) والمائل (Oblimin)، وتفسير التشبعات وتسمية العوامل. والمثال عشرة اختبارات تقيس قدرات في الذاكرة والإدراك والتفكير الابتكاري.</p>
+          </article>
+          <article class="chapter-card shadow-sm p-3 p-md-4 mb-3" id="chapter-22">
+            <div class="d-flex align-items-center gap-3 mb-2">
+              <span class="chapter-num">22</span>
+              <h4 class="h6 fw-bold mb-0">الفصل 22: تحليل التجمع</h4>
+            </div>
+            <p class="text-secondary mb-0" style="line-height: 1.95;">تحليل التجمع (Cluster Analysis) لتصنيف الحالات في مجموعات متجانسة، ومقارنته بالتحليل العاملي، وخطوات التحليل الهرمي: اختيار المتغيرات، وقياس المسافة بين الحالات، وتكوين التجمعات، وقراءة الشكل الشجري (Dendrogram). والمثال تصنيف واحد وعشرين نوعا من مسجلات الفيديو حسب تقديرات خصائصها.</p>
+          </article>
+
+          </section>
+
+          <section class="mb-5" id="practice-files">
+            <h2 class="h4 fw-bold section-title mb-3">ملفات التدريب</h2>
+            <p style="line-height: 2;">يصاحب الكتاب ملف مضغوط يحتوي على ملفات البيانات (‎.sav) وملفات الأوامر (‎.sps) المستخدمة في أمثلة الكتاب، مرتبة في حافظة لكل فصل تحمل رقمه (Chapter3 إلى Chapter22)، كما يشير إليها الكتاب في كل مثال. افتح ملف البيانات في برنامج SPSS واتبع خطوات الفصل لتحصل على النتائج نفسها.</p>
+            <a href="downloads/spss-4th-edition-files.zip" download="ملفات_تدريب_كتاب_SPSS_ط4.zip" class="btn btn-outline-danger btn-sm fw-semibold"><i class="bi bi-file-earmark-zip me-1"></i> تحميل ملفات التدريب (ZIP)</a>
+          </section>
+
+          <section class="mb-5" id="cite">
+            <h2 class="h4 fw-bold section-title mb-3">كيف تستشهد بهذا الكتاب</h2>
+            <div class="cite-box p-3 mb-3">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <strong class="small">APA – بالعربية</strong>
+                <button class="btn btn-outline-secondary btn-sm" onclick="copyCitation(document.getElementById('citeAr').innerText)"><i class="bi bi-clipboard"></i> نسخ</button>
+              </div>
+              <p class="mb-0" id="citeAr">أبو علام، رجاء محمود. (2026). <em>التحليل الإحصائي للبيانات باستخدام برنامج SPSS</em> (ط. 4). Zenodo. <a href="https://doi.org/10.5281/zenodo.25485298" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.25485298</a></p>
+            </div>
+            <div class="cite-box p-3 mb-3">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <strong class="small">APA – English</strong>
+                <button class="btn btn-outline-secondary btn-sm" onclick="copyCitation(document.getElementById('citeEn').innerText)"><i class="bi bi-clipboard"></i> Copy</button>
+              </div>
+              <p class="mb-0" id="citeEn" dir="ltr" style="text-align:left">Abouallam, R. M. (2026). <em>Al-taḥlīl al-iḥṣāʾī lil-bayānāt bi-istikhdām barnāmaj SPSS</em> [Statistical data analysis using SPSS] (4th ed.). Zenodo. <a href="https://doi.org/10.5281/zenodo.25485298" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.25485298</a></p>
+            </div>
+            <div class="cite-box p-3">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <strong class="small">BibTeX</strong>
+                <button class="btn btn-outline-secondary btn-sm" onclick="copyCitation(document.getElementById('citeBib').innerText)"><i class="bi bi-clipboard"></i> Copy</button>
+              </div>
+              <pre id="citeBib">@book{abouallam2026spss,
+  author    = {Abouallam, Ragaa Mahmoud},
+  title     = {التحليل الإحصائي للبيانات باستخدام برنامج SPSS},
+  edition   = {4},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25485298},
+  url       = {https://doi.org/10.5281/zenodo.25485298},
+  language  = {arabic}
+}</pre>
+            </div>
+            <p class="small text-muted mt-3 mb-0">الكتاب متاح مجانا للقراءة والتحميل للأغراض التعليمية والبحثية بموجب ترخيص المشاع الإبداعي: نَسب المُصنَّف – غير تجاري – منع الاشتقاق 4.0 دولي، مع ذكر المصدر.</p>
+          </section>
+
+          <section class="mb-2" id="english" lang="en" dir="ltr" style="text-align:left">
+            <h2 class="h5 fw-bold section-title mb-3">About this book (English)</h2>
+            <p style="line-height: 1.8;"><em>Statistical Data Analysis Using SPSS</em> (4th edition, 2026) by Prof. Ragaa Mahmoud Abouallam is an Arabic, step-by-step guide to analysing research data with IBM SPSS Statistics 32, written for graduate students and researchers in psychology, education and the behavioural sciences. Its 22 chapters cover data entry and transformation, exploratory and descriptive statistics, t-tests, one-way, factorial, repeated-measures and mixed ANOVA, ANCOVA, MANOVA, discriminant analysis, chi-square, nonparametric tests, correlation and partial correlation, simple and multiple regression, item analysis and reliability (Cronbach's alpha, split-half), factor analysis and cluster analysis. Each procedure is shown with both the point-and-click menus and SPSS syntax, using real research data supplied with the book. The 4th edition was updated to SPSS 32 by the author's students and family, keeping his original wording. Free PDF download; DOI: <a href="https://doi.org/10.5281/zenodo.25485298" target="_blank" rel="noopener">10.5281/zenodo.25485298</a>.</p>
+          </section>
+
+        </div>
+      </div>
+    </div>
+  </main>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Citation Toast Notification -->
+  <div class="toast-container">
+    <div id="citationToast" class="toast align-items-center text-bg-dark border-0 shadow-lg" role="alert" aria-live="assertive" aria-atomic="true">
+      <div class="d-flex">
+        <div class="toast-body small" id="toastMessage">
+          <i class="bi bi-clipboard-check text-success me-2 fs-6"></i> تم نسخ التوثيق المعتمد (APA) بنجاح إلى الحافظة!
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================== -->
+  <!-- FOOTER                                         -->
+  <!-- ============================================== -->
+  <footer class="text-white py-5" style="background-color: var(--academic-navy); border-top: 3px solid var(--academic-gold);">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-lg-6">
+          <h5 class="brand-font fw-bold mb-2" id="footerBrand">أ.د. رجاء محمود أبو علام</h5>
+          <p class="small text-white-50 mb-3" id="footerText" style="line-height: 1.8;">
+            أرشيف تذكاري وعلمي متكامل متاح للباحثين والطلاب للتعريف بالإنتاج الفكري والمؤلفات في علم النفس والتربية والإحصاء ومناهج البحث العلمي.
+          </p>
+          <div class="small text-white-50">
+            <i class="bi bi-geo-alt me-1 gold-accent"></i> <span id="footerAffiliation">كلية الدراسات العليا للتربية &mdash; جامعة القاهرة</span>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <h6 class="text-uppercase fw-bold gold-accent small mb-3" id="footerLinksTitle">أقسام الأرشيف</h6>
+          <ul class="list-unstyled small mb-0 d-grid gap-2">
+            <li><a href="cv.html" class="text-white-50 text-decoration-none" id="fLinkCv">السيرة الأكاديمية (CV)</a></li>
+            <li><a href="books.html" class="text-white-50 text-decoration-none" id="fLinkBooks">المؤلفات والكتب</a></li>
+            <li><a href="research.html" class="text-white-50 text-decoration-none" id="fLinkResearch">الأبحاث والدراسات</a></li>
+            <li><a href="assessments.html" class="text-white-50 text-decoration-none" id="fLinkAssessments">تقنين المقاييس</a></li>
+            <li><a href="honors.html" class="text-white-50 text-decoration-none" id="fLinkHonors">الجوائز والتكريمات</a></li>
+            
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <h6 class="text-uppercase fw-bold gold-accent small mb-3" id="footerInquiriesTitle">الاستفسارات الأكاديمية</h6>
+          <p class="small text-white-50 mb-2" id="footerInquiriesText">للاستفسارات العلمية، الاقتباسات، أو طلب مراجع الرسائل:</p>
+          <
+        </div>
+      </div>
+
+      <hr class="my-4 border-secondary opacity-25">
+      <div class="text-center small text-white-50">
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    var yearEl = document.getElementById("currentYear");
+    if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+        noResults.classList.add('d-none');
+      }
+    }
+
+    function copyCitation(text) {
+      // Robust clipboard copy with fallback
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(showToast).catch(() => legacyCopy(text));
+      } else {
+        legacyCopy(text);
+      }
+    }
+
+    function legacyCopy(text) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.focus();
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        showToast();
+      } catch (err) {
+        console.error('Copy fallback failed', err);
+      }
+      document.body.removeChild(textarea);
+    }
+
+    function showToast() {
+  </script>
+</body>
+</html>
