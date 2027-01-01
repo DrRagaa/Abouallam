@@ -40,7 +40,10 @@
     "name": "رجاء محمود أبو علام",
     "alternateName": "Ragaa Mahmoud Abouallam",
     "jobTitle": "أستاذ بمعهد الدراسات التربوية، جامعة القاهرة",
-    "url": "https://drragaa.github.io/Abouallam/cv.html"
+    "url": "https://drragaa.github.io/Abouallam/cv.html",
+    "sameAs": [
+      "https://www.wikidata.org/wiki/Q143401262"
+    ]
   },
   "bookEdition": "الطبعة الرابعة",
   "datePublished": "2026",
@@ -58,7 +61,9 @@
     "value": "10.5281/zenodo.25485298"
   },
   "sameAs": [
-    "https://doi.org/10.5281/zenodo.25485298"
+    "https://doi.org/10.5281/zenodo.25485298",
+    "https://www.wikidata.org/wiki/Q143437450",
+    "https://archive.org/details/spss-4th-edition"
   ],
   "url": "https://drragaa.github.io/Abouallam/spss-book.html",
   "image": "https://drragaa.github.io/Abouallam/assets/spss-4th-edition-cover.jpg",
@@ -360,53 +365,53 @@
   </style>
 </head>
 <body>
-  <!-- ============================================== -->
-  <!-- NAVIGATION BAR                                -->
-  <!-- ============================================== -->
-  <nav class="navbar navbar-expand-lg navbar-dark sticky-top" style="background-color: var(--academic-navy);">
-    <div class="container">
-      <a class="navbar-brand brand-font fw-bold d-flex align-items-center gap-2" href="index.html">
-        <i class="bi bi-mortarboard-fill gold-accent fs-4"></i>
-        <span id="navBrand">أ.د. رجاء محمود أبو علام</span>
-      </a>
-      
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-
-      <div class="collapse navbar-collapse" id="navMenu">
-        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
-          <li class="nav-item">
-            <a class="nav-link" id="navHome" href="index.html">الرئيسية</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" id="navCv" href="cv.html">السيرة الأكاديمية (CV)</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link active" id="navBooks" href="books.html">المؤلفات والكتب</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" id="navResearch" href="research.html">الأبحاث والدراسات</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" id="navAssessments" href="assessments.html">تقنين المقاييس</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" id="navHonors" href="honors.html">الجوائز والتكريمات</a>
-          </li>
-          
-        </ul>
-
-        <!-- Language Switcher Controls 
-        <div class="btn-group" role="group" aria-label="Language Selector">
-          <button type="button" class="btn btn-outline-light btn-sm lang-btn active" onclick="switchLanguage('ar')">العربية</button>
-          <button type="button" class="btn btn-outline-light btn-sm lang-btn" onclick="switchLanguage('en')">English</button>
-          <button type="button" class="btn btn-outline-light btn-sm lang-btn" onclick="switchLanguage('tr')">Türkçe</button>
-        </div>
--->
-      </div>
-    </div>
-  </nav>
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://drragaa.github.io/Abouallam/#person",
+      "name": "رجاء محمود أبو علام",
+      "alternateName": "Ragaa Mahmoud Abouallam",
+      "url": "https://drragaa.github.io/Abouallam/",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q143401262"
+      ]
+    },
+    {
+      "@type": "Book",
+      "name": "التحليل الإحصائي للبيانات باستخدام برنامج SPSS",
+      "bookEdition": "الطبعة الرابعة",
+      "datePublished": "2026",
+      "inLanguage": "ar",
+      "author": {
+        "@id": "https://drragaa.github.io/Abouallam/#person"
+      },
+      "url": "https://drragaa.github.io/Abouallam/spss-book.html",
+      "sameAs": [
+        "https://doi.org/10.5281/zenodo.25485298",
+        "https://www.wikidata.org/wiki/Q143437450"
+      ],
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": "Book",
+      "name": "مناهج البحث في العلوم النفسية والتربوية",
+      "bookEdition": "الطبعة التاسعة",
+      "datePublished": "2014",
+      "inLanguage": "ar",
+      "numberOfPages": 792,
+      "isbn": "977-316-209-5",
+      "publisher": {
+        "@type": "Organization",
+        "name": "دار النشر للجامعات"
+      },
+      "author": {
+        "@id": "https://drragaa.github.io/Abouallam/#person"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q143458111"
+      ],
+      "url": "https://drragaa.github.io/Abouallam/books.html",
+      "workExample": {
   <!-- ============================================== -->
   <!-- PAGE HEADER                                    -->
   <!-- ============================================== -->
@@ -430,6 +435,7 @@
             <a href="downloads/spss-4th-edition.pdf" download="التحليل_الإحصائي_SPSS_ط4_أبوعلام.pdf" class="btn btn-danger fw-semibold"><i class="bi bi-file-earmark-pdf me-1"></i> تحميل الكتاب PDF</a>
             <a href="downloads/spss-4th-edition-files.zip" download="ملفات_تدريب_كتاب_SPSS_ط4.zip" class="btn btn-outline-light fw-semibold"><i class="bi bi-file-earmark-zip me-1"></i> ملفات التدريب</a>
             <a href="https://doi.org/10.5281/zenodo.25485298" target="_blank" rel="noopener" class="btn btn-outline-warning fw-semibold"><i class="bi bi-link-45deg me-1"></i> صفحة الكتاب على Zenodo</a>
+            <a href="https://archive.org/details/spss-4th-edition" target="_blank" rel="noopener" class="btn btn-outline-light fw-semibold"><i class="bi bi-book me-1"></i> اقرأ على أرشيف الإنترنت</a>
           </div>
         </div>
         <div class="col-lg-4 text-center">
@@ -453,13 +459,15 @@
               <h2 class="h6 fw-bold mb-3"><i class="bi bi-info-circle gold-accent me-1"></i> بيانات الكتاب</h2>
               <table class="table table-sm info-table small mb-0">
                 <tbody>
-                  <tr><th>المؤلف</th><td><a href="cv.html">أ.د. رجاء محمود أبو علام</a></td></tr>
+                  <tr><th>المؤلف</th><td><a href="cv.html">أ.د. رجاء محمود أبو علام</a> <a href="https://www.wikidata.org/wiki/Q143401262" target="_blank" rel="noopener" class="small text-muted" title="Wikidata">(Wikidata)</a></td></tr>
                   <tr><th>الطبعة</th><td>الرابعة، 2026</td></tr>
                   <tr><th>الطبعات السابقة</th><td>2002، 2006، 2009</td></tr>
                   <tr><th>الإصدار المعتمد</th><td>IBM SPSS Statistics 32</td></tr>
                   <tr><th>عدد الصفحات</th><td>605 صفحات، 22 فصلا</td></tr>
                   <tr><th>اللغة</th><td>العربية</td></tr>
                   <tr><th>DOI</th><td><a href="https://doi.org/10.5281/zenodo.25485298" target="_blank" rel="noopener" dir="ltr">10.5281/zenodo.25485298</a></td></tr>
+                  <tr><th>Wikidata</th><td><a href="https://www.wikidata.org/wiki/Q143437450" target="_blank" rel="noopener" dir="ltr">Q143437450</a></td></tr>
+                  <tr><th>أرشيف الإنترنت</th><td><a href="https://archive.org/details/spss-4th-edition" target="_blank" rel="noopener" dir="ltr">archive.org</a></td></tr>
                   <tr><th>الترخيص</th><td><a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.ar" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a></td></tr>
                   <tr><th>التحديث</th><td>تلاميذ المؤلف وأسرته</td></tr>
                 </tbody>
@@ -729,41 +737,65 @@
     </div>
   </main>
 
+          <p class="text-muted">دراسة رائدة مبكرة في علم النفس السيكوسوماتي، تتناول الآثار الفسيولوجية والبدنية المترتبة على حالات القلق والتوتر العصبي والضغوط الحياتية المزمنة، وتطرح استراتيجيات الإرشاد والوقاية النفسية.</p>
+        </div>
+        <div class="modal-footer"><button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">إغلاق</button></div>
       </div>
     </div>
   </div>
 
-  <!-- Citation Toast Notification -->
-  <div class="toast-container">
-    <div id="citationToast" class="toast align-items-center text-bg-dark border-0 shadow-lg" role="alert" aria-live="assertive" aria-atomic="true">
-      <div class="d-flex">
-        <div class="toast-body small" id="toastMessage">
-          <i class="bi bi-clipboard-check text-success me-2 fs-6"></i> تم نسخ التوثيق المعتمد (APA) بنجاح إلى الحافظة!
+  <!-- Modal 16 -->
+  <div class="modal fade" id="modalBook16" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+
+          <h5 class="modal-title fw-bold">التحليل الإحصائي للبيانات باستخدام برنامج SPSS – الطبعة الرابعة</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
         </div>
+        <div class="modal-body p-4 small" style="line-height: 1.8;">
+          <div class="alert alert-light border mb-3"><strong>الطبعة:</strong> الرابعة، محدّثة وفقاً للإصدار IBM SPSS Statistics 32 &bull; <strong>المجال:</strong> الإحصاء الوصفي والاستدلالي وتحليل بيانات البحوث &bull; <strong>DOI:</strong> <a href="https://doi.org/10.5281/zenodo.25485298" target="_blank" rel="noopener">10.5281/zenodo.25485298</a> &bull; <strong>Wikidata:</strong> <a href="https://www.wikidata.org/wiki/Q143437450" target="_blank" rel="noopener" dir="ltr">Q143437450</a></div>
+          <h6 class="fw-bold text-primary mb-2">نبذة تفصيلية:</h6>
+          <p class="text-muted">كتاب يأخذ بيد الباحث في تحليل بيانات بحثه خطوة بخطوة، بدءا من إدخال البيانات في البرنامج ومرورا بمعالجتها وتحليلها، وانتهاء بتفسير النتائج وكتابتها. ألفه الأستاذ الدكتور رجاء محمود أبو علام – رحمه الله – لطلبة الدراسات العليا والباحثين في العلوم النفسية والتربوية والسلوكية. ويتناول في اثنين وعشرين فصلا وصف البيانات، واختبار الفروض، ودراسة العلاقات بين المتغيرات، وبناء المقاييس. وقد حدّث تلاميذ المؤلف وأسرته هذه الطبعة وفقا للإصدار 32 من البرنامج، مع الحفاظ على كلمات المؤلف وأسلوبه كما هي.</p>
+          <h6 class="fw-bold text-primary mb-2">محتويات الكتاب (22 فصلاً):</h6>
+          <p class="fw-semibold mb-1 mt-2">القسم الأول: مقدمة</p>
+          <ol class="text-muted mb-1" start="1">
+            <li>تحليل البيانات والبحث العلمي</li>
+            <li>تحليل البيانات باستخدام الحاسب الآلي</li>
+            <li>تعديل البيانات</li>
+          </ol>
+          <p class="fw-semibold mb-1 mt-2">القسم الثاني: التحليل الوصفي للبيانات</p>
+          <ol class="text-muted mb-1" start="4">
+            <li>استكشاف البيانات</li>
+            <li>وصف البيانات</li>
+          </ol>
+          <p class="fw-semibold mb-1 mt-2">القسم الثالث: اختبار الفروض</p>
+          <ol class="text-muted mb-1" start="6">
+            <li>دراسة الفروق بين متوسطين</li>
+            <li>دراسة الفروق بين أكثر من متوسطين</li>
+            <li>تحليل التباين الثنائي (بين المجموعات)</li>
+            <li>تحليل التباين داخل المجموعات</li>
+            <li>تحليل التباين المختلط</li>
+            <li>تحليل التغاير الأحادي</li>
+            <li>تحليل التباين المتعدد</li>
+            <li>التحليل التمييزي</li>
+            <li>اختبار مربع كاي للاستقلالية</li>
+            <li>الإحصاء اللامعلمي</li>
+          </ol>
+          <p class="fw-semibold mb-1 mt-2">القسم الرابع: دراسة العلاقات</p>
+          <ol class="text-muted mb-1" start="16">
+            <li>معامل الارتباط</li>
+            <li>الارتباط الجزئي</li>
+            <li>الانحدار البسيط</li>
+            <li>الانحدار المتعدد</li>
+          </ol>
+          <p class="fw-semibold mb-1 mt-2">القسم الخامس: بناء المقاييس</p>
+          <ol class="text-muted mb-1" start="20">
 
-      </div>
-    </div>
-  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    var yearEl = document.getElementById("currentYear");
+    if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-  <!-- ============================================== -->
-  <!-- FOOTER                                         -->
-  <!-- ============================================== -->
-  <footer class="text-white py-5" style="background-color: var(--academic-navy); border-top: 3px solid var(--academic-gold);">
-    <div class="container">
-      <div class="row gy-4">
-        <div class="col-lg-6">
-          <h5 class="brand-font fw-bold mb-2" id="footerBrand">أ.د. رجاء محمود أبو علام</h5>
-          <p class="small text-white-50 mb-3" id="footerText" style="line-height: 1.8;">
-            أرشيف تذكاري وعلمي متكامل متاح للباحثين والطلاب للتعريف بالإنتاج الفكري والمؤلفات في علم النفس والتربية والإحصاء ومناهج البحث العلمي.
-          </p>
-          <div class="small text-white-50">
-            <i class="bi bi-geo-alt me-1 gold-accent"></i> <span id="footerAffiliation">كلية الدراسات العليا للتربية &mdash; جامعة القاهرة</span>
-          </div>
-        </div>
-
-        <div class="col-6 col-lg-3">
-          <h6 class="text-uppercase fw-bold gold-accent small mb-3" id="footerLinksTitle">أقسام الأرشيف</h6>
-          <ul class="list-unstyled small mb-0 d-grid gap-2">
             <li><a href="cv.html" class="text-white-50 text-decoration-none" id="fLinkCv">السيرة الأكاديمية (CV)</a></li>
             <li><a href="books.html" class="text-white-50 text-decoration-none" id="fLinkBooks">المؤلفات والكتب</a></li>
             <li><a href="research.html" class="text-white-50 text-decoration-none" id="fLinkResearch">الأبحاث والدراسات</a></li>
@@ -782,43 +814,19 @@
 
       <hr class="my-4 border-secondary opacity-25">
       <div class="text-center small text-white-50">
+        &copy; <span id="currentYear"></span> <span id="footerCopyright">موقع وأرشيف أ.د. رجاء محمود أبو علام. محفوظ لغايات البحث العلمي والتعليم.</span>
+      </div>
+    </div>
+  </footer>
 
+  <!-- ============================================== -->
+  <!-- JAVASCRIPT: BOOTSTRAP, SEARCH, & TRANSLATIONS  -->
+  <!-- ============================================== -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
   <script>
-    var yearEl = document.getElementById("currentYear");
-    if (yearEl) yearEl.textContent = new Date().getFullYear();
-
-        noResults.classList.add('d-none');
-      }
-    }
-
-    function copyCitation(text) {
-      // Robust clipboard copy with fallback
-      if (navigator.clipboard && window.isSecureContext) {
-        navigator.clipboard.writeText(text).then(showToast).catch(() => legacyCopy(text));
-      } else {
-        legacyCopy(text);
-      }
-    }
-
-    function legacyCopy(text) {
-      const textarea = document.createElement('textarea');
-      textarea.value = text;
-      textarea.style.position = 'fixed';
-      textarea.style.opacity = '0';
-      document.body.appendChild(textarea);
-      textarea.focus();
-      textarea.select();
-      try {
-        document.execCommand('copy');
-        showToast();
-      } catch (err) {
-        console.error('Copy fallback failed', err);
-      }
-      document.body.removeChild(textarea);
-    }
-
-    function showToast() {
+    // Automatic year updater
+    document.getElementById("currentYear").textContent = new Date().getFullYear();
   </script>
 </body>
 </html>
